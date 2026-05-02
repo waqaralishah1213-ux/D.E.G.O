@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dark Eagle Gaming Official</title>
+    <meta name="description" content="Dark Eagle Gaming Official. Professional gaming content and viral YouTube thumbnail design services from Peshawar.">
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { 
+            background: #0a0a0a; 
+            color: #fff; 
+            font-family: 'Arial', sans-serif; 
+            line-height: 1.6;
+        }
+        .hero { 
+            background: linear-gradient(rgba(0,0,0,0.8), rgba(0,0,0,0.8)), #1a0000;
+            text-align: center; 
+            padding: 120px 20px; 
+            border-bottom: 3px solid #ff0000;
+            min-height: 70vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+        }
+        .hero h1 { 
+            font-size: 3.2rem; 
+            color: #ff0000; 
+            text-shadow: 0 0 15px #ff0000;
+            margin-bottom: 15px;
+        }
+        .hero p { 
+            font-size: 1.3rem; 
+            color: #ccc; 
+            margin-bottom: 40px;
+            max-width: 700px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+        .btn { 
+            background: #ff0000; 
+            color: white; 
+            padding: 16px 40px; 
+            text-decoration: none; 
+            border-radius: 6px; 
+            font-weight: bold; 
+            font-size: 1.1rem;
+            display: inline-block;
+            margin: 10px;
+            transition: 0.3s;
+            border: 2px solid #ff0000;
+        }
+        .btn:hover { 
+            background: transparent; 
+            box-shadow: 0 0 20px #ff0000;
+            transform: translateY(-2px);
+        }
+        .btn-outline {
+            background: transparent;
+        }
+        .btn-outline:hover {
+            background: #ff0000;
+        }
+        .about { 
+            padding: 70px 20px; 
+            max-width: 900px; 
+            margin: auto; 
+            text-align: center;
+            background: #111; 
+        }
+        .about h2 { 
+            font-size: 2.5rem; 
+            color: #ff0000; 
+            margin-bottom: 25px; 
+        }
+        .about p {
+            font-size: 1.1rem;
+            color: #ddd;
+        }
+        .footer { 
+            background: #000; 
+            text-align: center; 
+            padding: 30px; 
+            border-top: 2px solid #ff0000;
+            color: #888;
+        }
+        @media (max-width: 768px) {
+            .hero h1 { font-size: 2.2rem; }
+            .hero { padding: 80px 20px; }
+            .btn { display: block; margin: 15px auto; width: 85%; }
+        }
+    </style>
+</head>
+<body>
+    <div class="hero">
+        <h1>🦅 DARK EAGLE GAMING OFFICIAL</h1>
+        <p>Viral Gaming Content & Professional YouTube Thumbnails<br>Fortnite • GTA V • Minecraft • Roblox</p>
+        <div>
+            <a href="https://www.youtube.com/@darkeaglegamingofficial" class="btn">Subscribe on YouTube</a>
+            <a href="https://www.fiverr.com/s/ZmXGV34" class="btn btn-outline">Hire Me on Fiverr</a>
+        </div>
+    </div>
+
+    <div class="about">
+        <h2>About Me</h2>
+        <p>I'm Waqar from Peshawar. I create high-CTR gaming thumbnails that help YouTubers get more views and subscribers.<br><br>
+        ⚡ 24 Hour Delivery | 🔄 Unlimited Revisions | 💯 100% Satisfaction Guaranteed</p>
+    </div>
+
+    <div class="footer">
+        <p>© 2026 Dark Eagle Gaming Official | Peshawar, Pakistan</p>
+    </div>
+</body>
+</html>
